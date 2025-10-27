@@ -1,0 +1,202 @@
+.img-logo {
+    width: 30px;
+    margin-left: 30px;
+    margin-right: 20px;
+}
+
+.logo {
+    display: flex;
+    justify-content: start;
+    align-items: center;
+    height: 60px;
+
+}
+
+/* EN TU CSS, BUSCA .img-fondo Y MODIFÍCALO ASÍ: */
+
+.img-fondo {
+
+    width: 100%;
+    height: auto;
+    display: block; /* Buena práctica para eliminar espacios fantasma */
+}
+
+/* AÑADE ESTO AL FINAL DE TU ARCHIVO CSS: */
+
+.seccion-button .button2 {
+    position: absolute;
+    top: 70%;
+    transform: translate(-50%, -50%);
+}
+
+
+.button2{
+    background-color: #007bff; 
+    color: white;
+    padding: 15px 30px;
+    border-radius: 8px;
+    border-color: #007bff;
+    border: 1px solid #007bff;
+}
+
+
+
+.seccion-button {
+   
+    position: relative;
+    text-align: center;
+}
+
+
+
+body {
+    margin-top: 0;
+    margin-left: 0;
+    margin-right: 0;
+}
+
+a {
+    text-decoration: none;
+    color: black;
+    font-size: 20px;
+    display: flex;
+    align-items: center;
+}
+
+
+.ul-1{
+    margin-right: 40px;
+    list-style: none;
+    display: flex;
+    gap: 20px;
+}
+
+header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    border-bottom: 1px solid rgb(212, 202, 202);
+
+}
+
+
+
+.button{
+    background-color: #007bff; 
+    color: white;
+    padding: 10px 20px;
+    border-radius: 8px;
+    border-color: #007bff;
+    border: 1px solid #007bff;
+}
+
+
+
+
+
+
+
+
+
+body {
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+    color: #333; 
+    background-color: #ffffff; 
+}
+
+main {
+    max-width: 1100px;
+    margin: auto ; 
+    padding: 20px;
+}
+
+h2 {
+    font-size: 2.5rem; 
+    color: #111;
+    margin-bottom: 15px;
+}
+
+h3 {
+    font-size: 1.25rem;
+    color: #222;
+    margin-bottom: 10px;
+}
+
+p {
+    font-size: 1rem; 
+    color: #555; 
+}
+
+
+
+
+
+.seccion-2 {
+    text-align: center; /* Centra el H2 y el párrafo introductorio */
+}
+
+.contenido-seccion-2-card {
+    display: flex;
+    gap: 30px; /* Espacio entre las tarjetas */
+    margin-top: 40px;
+    text-align: left; /* Alinea el texto de las tarjetas a la izquierda */
+}
+
+.contenido-seccion-2-card article {
+    border: 1px solid #e0e0e0; 
+    border-radius: 10px;
+    padding: 25px;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.05);
+}
+
+.contenido-seccion-2-card article img {
+    width: 40px; /* Tamaño para los íconos */
+    height: 40px;
+    margin-bottom: 15px;
+}
+
+
+.seccion-3 {
+    text-align: center;
+    padding: 80px 20px;
+    border-top: 1px solid #f0f0f0; 
+    margin-top: 60px;
+}
+
+
+footer {
+    display: flex;
+    /* border-top: 1px solid #e0e0e0;  */
+    margin-top: 40px;
+    align-items: center;
+    flex-direction: column;
+    
+}
+.ul-2{
+    list-style: none;
+    display: flex;
+    gap: 400px;
+}
+
+/* 
+ .footer-nav ul {
+    display: flex;
+    justify-content: space-between; 
+    align-items: center;
+    list-style: none;
+    padding: 0;
+    margin: 0 0 20px 0;
+    gap: 30px;
+}
+
+footer .footer-nav a {
+    color: #555;
+    font-size: 0.9rem;
+}
+
+
+footer p {
+    text-align: center; 
+    color: #777;
+    margin: 0;
+} */
